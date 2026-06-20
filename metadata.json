@@ -1,0 +1,6 @@
+{
+  "name": "Shaveta Creative Corner",
+  "description": "Elegant, handmade crafts, customized gifts, festive decor, and artistic personalized items by Shaveta Creative Corner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-outfit: "Outfit", system-ui, sans-serif;
+
+  /* Natural Tones Theme Colors */
+  --color-natural-bg: #FCF9F6;
+  --color-natural-dark: #4A4A4A;
+  --color-natural-primary: #5C4D42;
+  --color-natural-gold: #D4AF37;
+  --color-natural-gold-hover: #B8962E;
+  --color-natural-peach: #FFF2F0;
+  --color-natural-peach-border: #F5E1DE;
+  --color-natural-cream: #F9F4EE;
+  --color-natural-border: #E8DCC4;
+  --color-natural-muted: #8A7A6C;
+  --color-natural-olive: #7A6B5D;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-natural-dark);
+    background-color: var(--color-natural-bg);
+  }
+}
+
+/* Custom utility styles for refined branding colors */
+.text-gold {
+  background: linear-gradient(135deg, #B8962E 0%, #D4AF37 50%, #B8962E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gold {
+  background: linear-gradient(135deg, #B8962E 0%, #D4AF37 50%, #B8962E 100%);
+}
+
+.border-gold {
+  border-color: #D4AF37;
+}
+
+/* Delicate custom scrollbar for beautiful styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FCF9F6;
+}
+::-webkit-scrollbar-thumb {
+  background: #E8DCC4;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C8BBA0;
+}
+
+
